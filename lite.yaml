@@ -49,7 +49,7 @@ packages:
       ##   esp32_s2_uart.yaml - ESP32-S2
       ##   esp32_c3_uart.yaml - ESP32-C3
       ##   esp32_c6_uart.yaml - ESP32-C6
-      - packages/esp32_uart.yaml
+      - packages/esp32_c3_uart.yaml
       ## Enable automatic fan speed management with CO2 sensor.
       # - packages/tion/auto_co2.yaml
       ## Enable additional entities to auto_co2 configuration.
