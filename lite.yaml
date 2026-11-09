@@ -7,8 +7,8 @@ substitutions:
 
   ## UART configuration.
   ## !!! Make sure to use YOUR pins or remove if you are using board specific package.
-  tx_pin: TX
-  rx_pin: RX
+  tx_pin: GPIO21
+  rx_pin: GPIO20
 
   ## WiFi settings.
   wifi_ssid: SyJet-Home
