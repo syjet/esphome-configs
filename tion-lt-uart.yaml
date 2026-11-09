@@ -11,7 +11,7 @@ substitutions:
   rx_pin: RX
 
   ## WiFi settings.
-  wifi_ssid: Home-SyJet
+  wifi_ssid: SyJet-Home
   wifi_password: 9184412091!
   ## WiFi Access Point password.
   wifi_ap_password: tion-0123-lt
@@ -49,7 +49,7 @@ packages:
       ##   esp32_s2_uart.yaml - ESP32-S2
       ##   esp32_c3_uart.yaml - ESP32-C3
       ##   esp32_c6_uart.yaml - ESP32-C6
-      - esp32_c3_uart.yaml
+      - packages/esp32_c3_uart.yaml 
       ## Enable automatic fan speed management with CO2 sensor.
       # - packages/tion/auto_co2.yaml
       ## Enable additional entities to auto_co2 configuration.
@@ -273,4 +273,3 @@ button:
     ## Has no effect if spruthub.yaml if enabled and can be removed in this case.
     confirm:
       name: Reset Filter Confirm
-
