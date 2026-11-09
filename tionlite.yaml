@@ -79,7 +79,7 @@ packages:
 ## It is strongly recommended to remove if you use MQTT!!!
 api:
   encryption:
-    key: !9Fya4gcJZhis4C+Ek1mZjOPuWca7PkXjjucCj1rRn2k=
+    key: W4I1g0HJnsNKLrCeydYotgjnR7y9iwAA9zboa+hbYQ8=
   ## Uncomment next line if you do not use Home Assistant.
   #reboot_timeout: 0s
 
