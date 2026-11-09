@@ -25,6 +25,5 @@ wifi:
   password: !secret wifi_password
   ap:
     ssid: TionLite Fallback Hotspot
-    password: "K6PZKKuykjI9"
-
+    password: 9184412091!
 captive_portal:
