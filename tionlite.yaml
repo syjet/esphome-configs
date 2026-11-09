@@ -11,10 +11,10 @@ substitutions:
   rx_pin: RX
 
   ## WiFi settings.
-  wifi_ssid: SyJet-Home
+  wifi_ssid: Home-SyJet!
   wifi_password: 9184412091!
   ## WiFi Access Point password.
-  wifi_ap_password: 9184412091!
+  wifi_ap_password: tion-0123-lt
 
 packages:
   tion:
@@ -77,6 +77,11 @@ packages:
 
 ## Enable Home Assistant API connection.
 ## It is strongly recommended to remove if you use MQTT!!!
+api:
+  ## Uncomment next line if you do not use Home Assistant.
+  #reboot_timeout: 0s
+
+## WiFi access point configuration.
 wifi:
   ## Comment next 2 lines to enable manual WiFi configuration via access point.
   ssid: $wifi_ssid
