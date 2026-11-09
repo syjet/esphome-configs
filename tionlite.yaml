@@ -91,6 +91,7 @@ wifi:
   ## Comment next 2 lines to set access point without password.
   ap:
     password: $wifi_ap_password
+  use_address: 192.168.22.238
   ## To completely remove access point remove previous two lines and uncomment next one.
   #ap: !remove
 
