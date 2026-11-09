@@ -11,10 +11,10 @@ substitutions:
   rx_pin: RX
 
   ## WiFi settings.
-  wifi_ssid: !secret wifi_ssid
-  wifi_password: !secret wifi_password
+  wifi_ssid: SyJet-Home
+  wifi_password: 9184412091!
   ## WiFi Access Point password.
-  wifi_ap_password: tion-0123-lt
+  wifi_ap_password: 9184412091!
 
 packages:
   tion:
