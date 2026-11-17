@@ -57,9 +57,9 @@ packages:
       ## Proxy internal Tion BLE module.
       - packages/tion/3s_proxy.yaml
       ## Enable automatic fan speed management with CO2 sensor.
-      # - packages/tion/auto_co2.yaml
+      - packages/tion/auto_co2.yaml
       ## Enable additional entities to auto_co2 configuration.
-      # - packages/tion/auto_co2_config.yaml
+      - packages/tion/auto_co2_config.yaml
       ## Uncomment to use MQTT.
       # - packages/mqtt.yaml
       ## Uncomment to use it with SprutHub. Must be right after mqtt.yaml.
@@ -129,8 +129,8 @@ tion:
   ## Uncomment to enable automatic co2 fan speed management.
   ## Also required uncommented tion/auto_co2.yaml and tion/auto_co2_config.yaml.
   ## Please find example of co2 sensor by searching co2_value in this file.
-  # auto:
-  #   co2: co2_value # this is not an id from HA but id from your sensor in this config
+  auto:
+    co2: co2_value # this is not an id from HA but id from your sensor in this config
   ##
   ## Optional, Enable presets. Default: <empty> (no presets)
   ## You can define any number of presets with any name.
@@ -202,9 +202,9 @@ sensor:
     name: Boost Time Left
   ##
   ## Example of sensor from Home Assistant.
-  #- platform: homeassistant
-  #  id: co2_value
-  #  entity_id: sensor.bedroom_air_monitor_co2
+  - platform: homeassistant
+    id: co2_value
+    entity_id: sensor.detskaia_magicair_co2
   ##
   ## Example of sensor from MQTT broker.
   #- platform: mqtt_subscribe
@@ -284,3 +284,10 @@ button:
     ## Has no effect if spruthub.yaml if enabled and can be removed in this case.
     confirm:
       name: Reset Filter Confirm
+      
+interval:
+  - interval: 30s
+    then:
+      - logger.log:
+          format: "CO2: %.0f ppm"
+          args: [ 'id(co2_value).state' ]
