@@ -204,7 +204,7 @@ sensor:
   ## Example of sensor from Home Assistant.
   - platform: homeassistant
     id: co2_value
-    entity_id: sensor.tion_magicair_bs310_co2
+    entity_id: sensor.tion_datchik_co2_co2
   ##
   ## Example of sensor from MQTT broker.
   #- platform: mqtt_subscribe
