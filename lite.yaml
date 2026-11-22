@@ -51,7 +51,7 @@ packages:
       ##   esp32_c6_uart.yaml - ESP32-C6
       - packages/esp32_c3_uart.yaml
       ## Enable automatic fan speed management with CO2 sensor.
-      - packages/tion/auto_co2.yaml
+      # - packages/tion/auto_co2.yaml
       ## Enable additional entities to auto_co2 configuration.
       - packages/tion/auto_co2_config.yaml
       ## Uncomment to use MQTT.
@@ -132,6 +132,7 @@ tion:
   ## Please find example of co2 sensor by searching co2_value in this file.
   auto:
     co2: co2_value # this is not an id from HA but id from your sensor in this config
+    pi_controller:
   ##
   ## Optional, Enable presets. Default: <empty> (no presets)
   ## You can define any number of presets with any name.
