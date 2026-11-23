@@ -293,6 +293,7 @@ interval:
   - interval: 30s
     then:
       - logger.log:
+          level: INFO
           format: "CO2: %.0f ppm | Fan speed: %d"
           args:
             - 'id(co2_value).state'
