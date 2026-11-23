@@ -132,6 +132,9 @@ tion:
   auto:
     co2: co2_value # this is not an id from HA but id from your sensor in this config
     pi_controller:
+      kp: 0.21
+      ti: 9
+      db: 65
   ##
   ## Optional, Enable presets. Default: <empty> (no presets)
   ## You can define any number of presets with any name.
