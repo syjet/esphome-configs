@@ -79,7 +79,7 @@ packages:
 ## It is strongly recommended to remove if you use MQTT!!!
 api:
   encryption:   !remove
-    #key: !secret tion_lite__encryption_key
+  #key: !secret tion_lite__encryption_key
   ## Uncomment next line if you do not use Home Assistant.
   #reboot_timeout: 0s
 
