@@ -104,7 +104,7 @@ vport:
     id: tion_uart_vport
     uart_id: tion_uart
     ## Optional, Interval between sending commands. Set to 0ms to send one command per loop.
-    # command_interval: 20ms
+    command_interval: 20ms
     ## Optional, Command queue size. Default: 10.
     # command_queue_size: 16
 
