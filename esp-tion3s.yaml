@@ -304,9 +304,16 @@ logger:
     wifi: INFO
     sensor: INFO
     api: INFO
-    uart: INFO
+    climate: INFO
+    homeassistant.sensor: INFO
+    vport: INFO
+    vport_queue: INFO
+    tion-api-uart-3s: INFO
+    tion-api-uart-lt: INFO
+    tion-api-writer: INFO
     tion-api-3s: DEBUG
     tion-api-lt: DEBUG
     tion_api_component: DEBUG
     tion-api: DEBUG
     pi_controller: VERBOSE
+
