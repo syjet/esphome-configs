@@ -120,7 +120,7 @@ tion:
   ## Optional, Updates sensor values on any state response or only if they have been changed. Default: false.
   force_update: False
   ## Optional, Periodically saves current state and restores it of power loss. Default: false.
-  restore_state: False
+  restore_state: True
   ## Optional, Allow to completely stop the fan without closing air valve. Default: false.
   ##   Limitations of fan off:
   ##     - min outdoor temperature is 5°C
@@ -309,3 +309,18 @@ logger:
     tion_api_component: DEBUG
     tion-api: DEBUG
     pi_controller: VERBOSE
+
+time:
+  - platform: homeassistant
+    id: ha_time
+
+udp:
+  - id: syslog_udp
+    addresses: 192.168.22.2
+    port: 514
+
+syslog:
+  udp_id: syslog_udp
+  time_id: ha_time
+  level: VERBOSE
+
