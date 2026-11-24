@@ -39,7 +39,7 @@ packages:
       ## Internal ESP32 temperature sensor.
       # - packages/common/esp32_temperature.yaml
       ## Web server support.
-      - packages/common/web_server.yaml
+      # - packages/common/web_server.yaml
       ## Additional virtual energy sensor.
       ## !!! Be sure to uncomment mqtt.yaml if you use it with MQTT.
       # - packages/tion/energy.yaml
