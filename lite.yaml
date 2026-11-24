@@ -35,7 +35,7 @@ packages:
       ## Internal ESP32 temperature sensor.
       # - packages/common/esp32_temperature.yaml
       ## Web server support.
-      - packages/common/web_server.yaml
+      # - packages/common/web_server.yaml
       ## Unlock Tion 30°C heating.
       # - packages/tion/temperature30c.yaml
       ## Additional  energy sensor.
