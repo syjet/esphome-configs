@@ -317,3 +317,17 @@ logger:
     tion-api: DEBUG
     pi_controller: VERBOSE
 
+time:
+  - platform: homeassistant
+    id: ha_time
+
+udp:
+  - id: syslog_udp
+    addresses: 192.168.22.2
+    port: 514
+
+syslog:
+  udp_id: syslog_udp
+  time_id: ha_time
+  level: VERBOSE
+
