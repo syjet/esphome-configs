@@ -290,3 +290,22 @@ interval:
           args:
             - 'id(co2_value).state'
             - 'id(tion_api).api()->get_state().get_fan_speed()'
+              
+logger:
+  level: VERBOSE
+  logs:
+    wifi: INFO
+    sensor: INFO
+    api: INFO
+    climate: INFO
+    homeassistant.sensor: INFO
+    vport: INFO
+    vport_queue: INFO
+    tion-api-uart-3s: INFO
+    tion-api-uart-lt: INFO
+    tion-api-writer: INFO
+    tion-api-3s: DEBUG
+    tion-api-lt: DEBUG
+    tion_api_component: DEBUG
+    tion-api: DEBUG
+    pi_controller: VERBOSE
