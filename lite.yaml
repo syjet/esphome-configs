@@ -135,8 +135,7 @@ tion:
     pi_controller:
       kp: 0.27
       ti: 8
-      db: 40
-
+      db: 25
   ##
   ## Optional, Enable presets. Default: <empty> (no presets)
   ## You can define any number of presets with any name.
