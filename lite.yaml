@@ -308,4 +308,9 @@ syslog:
   udp_id: syslog_udp
   time_id: ha_time
   level: INFO
+  
+uart:
+  - id: !extend tion_uart
+    rx_buffer_size: 1024
+
 
