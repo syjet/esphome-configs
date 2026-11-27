@@ -224,7 +224,14 @@ sensor:
   # - platform: template
   #   id: co2_value
   #   lambda: return 800;
-
+  - platform: template
+    name: "Fan Speed"
+    icon: "mdi:fan"
+    accuracy_decimals: 0
+    update_interval: 5s
+    lambda: |-
+      if (!id(tion_fan).state) return 0;
+      return id(tion_fan).speed;
 switch:
   ## Boost/Turbo switch.
   - platform: tion
@@ -317,4 +324,3 @@ fan:
   - platform: tion
     id: tion_fan
     name: Fan
-
