@@ -126,7 +126,7 @@ tion:
   ## Optional, Updates sensor values on any state response or only if they have been changed. Default: false.
   force_update: False
   ## Optional, Periodically saves current state and restores it of power loss. Default: false.
-  restore_state: true
+  restore_state: True
   ##
   ## Uncomment to enable automatic co2 fan speed management.
   ## Also required uncommented tion/auto_co2.yaml and tion/auto_co2_config.yaml.
