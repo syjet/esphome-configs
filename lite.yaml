@@ -171,7 +171,7 @@ climate:
     id: tion_climate
     name: Climate
     ## Add HEAT_COOL mode to support turn_on without touching current heater mode.
-    enable_heat_cool: True
+    enable_heat_cool: False
     ## Add addition "Automatic" fan mode. Affected only if auto is enabled.
     enable_fan_auto: True
     ## Add additional "Off" fan mode. Affected only if enable_kiv is on.
