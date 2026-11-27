@@ -53,7 +53,9 @@ packages:
       ## Enable automatic fan speed management with CO2 sensor.
       # - packages/tion/auto_co2.yaml
       ## Enable additional entities to auto_co2 configuration.
-      - packages/tion/auto_co2_config.yaml
+      - packages/tion/auto_co2_config.yaml     
+      ## Enable additional entities to pi_co2 configuration.  
+      - packages/tion/auto_pi_presets.yaml
       ## Uncomment to use MQTT.
       # - packages/mqtt.yaml
       ## Uncomment to use it with SprutHub. Must be right after mqtt.yaml.
