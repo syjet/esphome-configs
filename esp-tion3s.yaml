@@ -306,6 +306,32 @@ interval:
             - 'ESP.getFreeHeap()'
             - 'ESP.getHeapFragmentation()'
               
+logger:
+  level: VERBOSE
+  logs:
+    app: INFO
+    component: INFO
+    wifi: INFO
+    mqtt: INFO
+    mqtt.client: INFO
+    api: INFO
+    api.service: INFO
+    sensor: INFO
+    binary_sensor: INFO
+    switch: INFO
+    select: INFO
+    number: INFO
+    text_sensor: INFO
+    climate: INFO
+    tion: INFO
+    tion-api: INFO
+    tion-api-3s: INFO
+    tion-api-lt: INFO
+    tion_vport_uart: INFO
+    tion_api_component: INFO
+    scheduler: INFO
+    pi_controller: VERBOSE
+
 time:
   - platform: homeassistant
     id: ha_time
