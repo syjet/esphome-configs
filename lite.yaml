@@ -311,6 +311,12 @@ logger:
     tion-api-lt: DEBUG
     tion_vport_uart: DEBUG
     tion_api_component: DEBUG
+    tion_climate: INFO
+    tion-api-writer: INFO
+    tion-api-uart-3s: INFO
+    tion-api-uart-lt: INFO
+    vport: INFO
+    vport_queue: INFO
     pi_controller: VERBOSE
 
 time:
