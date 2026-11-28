@@ -309,18 +309,18 @@ interval:
 logger:
   level: VERBOSE
   logs:
-    component: DEBUG
-    wifi: DEBUG
-    mqtt: DEBUG
-    mqtt.client: DEBUG
-    api: DEBUG
-    api.service: DEBUG
-    tion: DEBUG
-    tion-api: DEBUG
-    tion-api-3s: DEBUG
-    tion-api-lt: DEBUG
-    tion_vport_uart: DEBUG
-    tion_api_component: DEBUG
+    component: INFO
+    wifi: INFO
+    mqtt: INFO
+    mqtt.client: INFO
+    api: INFO
+    api.service: INFO
+    tion: INFO
+    tion-api: INFO
+    tion-api-3s: INFO
+    tion-api-lt: INFO
+    tion_vport_uart: INFO
+    tion_api_component: INFO
     pi_controller: VERBOSE
 
 time:
