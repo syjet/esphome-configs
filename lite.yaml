@@ -296,8 +296,6 @@ interval:
             - 'esp_get_free_heap_size()'
             - 'heap_caps_get_minimum_free_size(MALLOC_CAP_8BIT)'
               
-logger:
-  level: INFO
 
 time:
   - platform: homeassistant
