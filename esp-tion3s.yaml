@@ -305,9 +305,7 @@ interval:
             - 'id(tion_api).api()->get_state().get_fan_speed()'
             - 'ESP.getFreeHeap()'
             - 'ESP.getHeapFragmentation()'
-logger:
-  level: INFO
-  
+              
 time:
   - platform: homeassistant
     id: ha_time
