@@ -299,10 +299,12 @@ interval:
     then:
       - logger.log:
           level: INFO
-          format: "CO2: %.0f ppm | Fan speed: %d"
+          format: "CO2: %.0fppm | Fan speed: %d | Free heap: %u B (frag %u%%)"
           args:
             - 'id(co2_value).state'
             - 'id(tion_api).api()->get_state().get_fan_speed()'
+            - 'ESP.getFreeHeap()'
+            - 'ESP.getHeapFragmentation()'
 logger:
   level: INFO
   
