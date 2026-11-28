@@ -306,6 +306,23 @@ interval:
             - 'ESP.getFreeHeap()'
             - 'ESP.getHeapFragmentation()'
               
+logger:
+  level: VERBOSE
+  logs:
+    component: DEBUG
+    wifi: DEBUG
+    mqtt: DEBUG
+    mqtt.client: DEBUG
+    api: DEBUG
+    api.service: DEBUG
+    tion: DEBUG
+    tion-api: DEBUG
+    tion-api-3s: DEBUG
+    tion-api-lt: DEBUG
+    tion_vport_uart: DEBUG
+    tion_api_component: DEBUG
+    pi_controller: VERBOSE
+
 time:
   - platform: homeassistant
     id: ha_time
@@ -318,7 +335,7 @@ udp:
 syslog:
   udp_id: syslog_udp
   time_id: ha_time
-  level: INFO
+  level: VERBOSE
 
 
 esphome:
