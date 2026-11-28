@@ -330,6 +330,12 @@ logger:
     tion_vport_uart: INFO
     tion_api_component: INFO
     scheduler: INFO
+    tion_climate: INFO
+    tion-api-writer: INFO
+    tion-api-uart-3s: INFO
+    tion-api-uart-lt: INFO
+    vport: INFO
+    vport_queue: INFO
     pi_controller: VERBOSE
 
 time:
