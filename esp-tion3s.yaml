@@ -322,5 +322,5 @@ syslog:
 
 
 esphome:
-  includes:
-    - tion_skip_check.h
+  build_flags:
+    - -DTION_SKIP_CONNECTION_CHECK
