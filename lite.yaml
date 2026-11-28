@@ -315,5 +315,5 @@ uart:
   - id: !extend tion_uart
     rx_buffer_size: 1024
 esphome:
-  includes:
-    - tion_skip_check.h
+  build_flags:
+    - -DTION_SKIP_CONNECTION_CHECK
