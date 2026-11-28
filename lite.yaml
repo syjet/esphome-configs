@@ -294,8 +294,7 @@ interval:
             - 'id(co2_value).state'
             - 'id(tion_api).api()->get_state().get_fan_speed()'
             - 'esp_get_free_heap_size()'
-            - 'heap_caps_get_minimum_free_size(MALLOC_CAP_8BIT)'
-              
+            - 'heap_caps_get_minimum_free_size(MALLOC_CAP_8BIT)'              
 
 time:
   - platform: homeassistant
