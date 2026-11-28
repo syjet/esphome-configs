@@ -75,13 +75,13 @@ packages:
       ## Tion type package. Do not comment or move or remove!
       - packages/tion/3s.yaml
 
-## Uncomment to enable MQTT connection and remove api section.
-## Do not forget to uncomment mqtt.yaml or if you plan to use SprutHub spruthub.yaml package above.
-# mqtt:
-#    broker: !secret mqtt_broker
-#    port: !secret mqtt_port
-#   username: !secret mqtt_username
-#   password: !secret mqtt_password
+## Direct MQTT client for local CO2 sensor (BeagleBone Black).
+mqtt:
+  broker: !secret mqtt_broker
+  port: !secret mqtt_port
+  username: !secret mqtt_username
+  password: !secret mqtt_password
+  discovery: false
 
 ## Enable Home Assistant API connection.
 ## It is strongly recommended to remove if you use MQTT!!!
@@ -208,15 +208,11 @@ sensor:
     type: boost_time_left
     name: Boost Time Left
   ##
-  ## Example of sensor from Home Assistant.
-  - platform: homeassistant
+  ## Direct CO2 sensor from local MQTT broker (BeagleBone Black).
+  - platform: mqtt_subscribe
     id: co2_value
-    entity_id: sensor.tion_co2_38_57_co2
-  ##
-  ## Example of sensor from MQTT broker.
-  #- platform: mqtt_subscribe
-  #  id: co2_value
-  #  topic: the/topic
+    topic: tion/tion_co2plus_614113353857/co2
+    expire_after: 60s
   ##
   ## Example of fake co2 constant value sensor.
   # - platform: template
