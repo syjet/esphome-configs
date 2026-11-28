@@ -248,6 +248,12 @@ number:
     name: Boost Time
     initial_value: 20min
     restore_value: True
+  ## Configure boost fan speed.
+  - platform: tion
+    id: tion_boost_fan_speed
+    type: boost_fan_speed
+    name: Boost Fan Speed
+    restore_value: True
 
 select:
   ## Optional, Air Intake control.
