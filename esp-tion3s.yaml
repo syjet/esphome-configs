@@ -320,3 +320,7 @@ syslog:
   time_id: ha_time
   level: INFO
 
+
+esphome:
+  includes:
+    - tion_skip_check.h
