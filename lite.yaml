@@ -11,10 +11,10 @@ substitutions:
   rx_pin: GPIO20
 
   ## WiFi settings.
-  wifi_ssid: SyJet-Home
-  wifi_password: 9184412091!
+  wifi_ssid: !secret wifi_ssid
+  wifi_password: !secret wifi_password
   ## WiFi Access Point password.
-  wifi_ap_password: "12345678"
+  wifi_ap_password: !secret wifi_ap_password
 
 packages:
   tion:
