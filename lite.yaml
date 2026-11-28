@@ -302,6 +302,8 @@ logger:
     app: INFO
     component: INFO
     wifi: INFO
+    wifi_esp8266: INFO
+    wifi_esp32: INFO
     mqtt: INFO
     mqtt.client: INFO
     api: INFO
