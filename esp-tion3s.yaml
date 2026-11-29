@@ -19,7 +19,8 @@ substitutions:
   wifi_password: !secret wifi_password
   ## WiFi Access Point password.
   wifi_ap_password: !secret wifi_ap_password
-
+  
+  ## Custom parameters for pi_controller.
   pi_custom_kp: "0.273"
   pi_custom_ti: "8"
   pi_custom_db: "20"
