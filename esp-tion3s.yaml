@@ -20,9 +20,9 @@ substitutions:
   ## WiFi Access Point password.
   wifi_ap_password: !secret wifi_ap_password
 
-  pi_custom_kp: "0.27"
-  pi_custom_ti: "9.1"
-  pi_custom_db: "21"
+  pi_custom_kp: "0.273"
+  pi_custom_ti: "8"
+  pi_custom_db: "20"
 
 
 packages:
