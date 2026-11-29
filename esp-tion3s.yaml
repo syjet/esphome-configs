@@ -20,6 +20,11 @@ substitutions:
   ## WiFi Access Point password.
   wifi_ap_password: !secret wifi_ap_password
 
+  pi_custom_kp: "0.27"
+  pi_custom_ti: "9.1"
+  pi_custom_db: "21"
+
+
 packages:
   tion:
     url: https://github.com/syjet/esphome-tion
@@ -134,9 +139,9 @@ tion:
   auto:
     co2: co2_value # this is not an id from HA but id from your sensor in this config
     pi_controller:
-      kp: 0.26
-      ti: 7
-      db: 15
+      kp: ${pi_custom_kp}
+      ti: ${pi_custom_ti}
+      db: ${pi_custom_db}
 
   ##
   ## Optional, Enable presets. Default: <empty> (no presets)
